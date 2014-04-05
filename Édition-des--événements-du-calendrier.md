@@ -1,4 +1,4 @@
-La documentation suivante présume que vous [êtes déjà  connectés au site Internet du CMC](https://github.com/club-montagne-canadien/cmc/wiki/Se-connecter-au-site-du-CMC) et que vous avez les privilèges requis pour éditer les contenus qui apparaissent dans le calendrier des événements du calendrier du club. Les utilisateurs du site touchés par cette documentation sont les éditeurs principaux et animateurs de sorties responsables du calendrier (rôle communications).
+La documentation suivante présume que vous [êtes déjà  connectés au site Internet du CMC](https://github.com/club-montagne-canadien/cmc/wiki/Se-connecter-au-site-du-CMC) et que vous avez les privilèges requis pour éditer les contenus qui apparaissent dans le calendrier des événements du club. Les utilisateurs du site touchés par cette documentation sont les éditeurs principaux et animateurs de sorties responsables du calendrier (rôle communications).
 
 Le calendrier des événements du CMC a une adresse unique pour chaque type d'activité proposée :
 
