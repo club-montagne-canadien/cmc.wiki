@@ -7,14 +7,15 @@ Le calendrier des événements du CMC a une adresse unique pour chaque type d'ac
 * [Randonnée pédestre](http://clubmontagnecanadien.qc.ca/calendrier-randonnee-pedestre)
 * [Entretien de sentiers](http://clubmontagnecanadien.qc.ca/calendrier-entretien-des-sentiers)
 
-C'est depuis cette interface que vous serez en mesure de faire un état des lieux et de consulter le calendrier public, tel que le voient les membres du club. Nuance importante, le calendrier est complètement public et visible par tous, seuls les informations de contact des animateurs sont restreintes aux membres actifs du club. Pour accéder à ces détails, il faut être authentifié dans le site. (Voir la rubrique [connexion au site](https://github.com/club-montagne-canadien/cmc/wiki/Se-connecter-au-site-du-CMC).)
+C'est depuis cette interface que vous serez en mesure de faire un état des lieux et de consulter le calendrier public, tel que le voient les membres du club. Nuance importante, le calendrier est complètement public et visible par tous, seules les informations de contact des animateurs sont restreintes aux membres actifs du club. Pour accéder à ces détails, il faut être authentifié dans le site. (Voir la rubrique [connexion au site](https://github.com/club-montagne-canadien/cmc/wiki/Se-connecter-au-site-du-CMC).)
 
-Le détail des événements du calendrier est affiché dans une fenêtre modale, c'est ainsi que les membres et visiteurs anonymes peuvent obtenir les informations détaillés de la sortie.
+Le détail des événements du calendrier est affiché dans une fenêtre modale, c'est ainsi que les membres et visiteurs anonymes peuvent obtenir les informations détaillées de la sortie.
 
 ## Ajouter un nouvel événement au calendrier
 
 * Rendez-vous à la [console de gestion des contenus](http://clubmontagnecanadien.qc.ca/admin/content) et sélectionnez le premier lien, « [Ajouter du contenu](http://clubmontagnecanadien.qc.ca/node/add) ».
-* Informez le champ titre adéquatement, c'est lui quei sera en vedette dans le calendrier des événements, il est donc obligatoire, ce que dénote l'astérisque à côté de la zone de saisie.
+* Sur l'écran suivant, sélectionnez le type de contenu , « [Calendrier des événements](http://clubmontagnecanadien.qc.ca/node/add/event-calendar) ».
+* Informez le champ titre adéquatement, c'est lui qui sera en vedette dans le calendrier des événements, il est donc obligatoire, ce que dénote l'astérisque à côté de la zone de saisie.
 * Fixez la date de l'événement à l'aide du sélecteur de date.
 * Décrivez la sortie en vos mots. Seul du texte brut, sans formatage, peut être saisi dans ce champ. Les retours de chariot et saut de ligne sont pris en compte. 
 * Informez les champs Lieux de randonnée, Kilométrage, Dénivelé, Niveau de difficulté selon les cotes et normes du club, propres à chaque activité.
@@ -24,7 +25,7 @@ Le détail des événements du calendrier est affiché dans une fenêtre modale,
 
 ### Valider et publier le contenu
 
-* Appuyez sur le bouton au libellé « Aperçu » en bas de page. Inspectez le contenu et apportez les modification souhaitées. 
+* Appuyez sur le bouton au libellé « Aperçu » en bas de page. Inspectez le contenu et apportez les modifications souhaitées. 
 * Appuyez sur le bouton « Enregistrer » afin de publier votre sortie, qui apparaîtra au calendrier du type d'activité sélectionnée.
 * C'est une bonne idée d'aller valider dans le détail l'apparence de notre activité telle qu'elle apparaît dans le calendrier même, dans la fenêtre modale.
 
@@ -36,16 +37,16 @@ Le détail des événements du calendrier est affiché dans une fenêtre modale,
 
 * [Télécharger/agrandir cette image](https://www.dropbox.com/s/pq1cxb932ligu5y/cmc-interface-gestion-contenus-globale.png) 
 
-La rubrique contenus, dans les menus d'administration de Drupal vous mène à la liste complète des contenus du site. Il est possible que vous ne disposiez pas de droits pour éditer et modifier tous les éléments de contenu du site, mais vous pourrez les voir, à tout le moins, depuis cette interface. Les droits sont attribués par type de contenus.
+La le lien « [Contenu](http://clubmontagnecanadien.qc.ca/admin/content) », dans les menus d'administration de Drupal, vous mène à la liste complète des contenus du site. Il est possible que vous ne disposiez pas de droits pour éditer et modifier tous les éléments de contenu du site, mais vous pourrez les voir, à tout le moins, depuis cette interface. Les droits sont attribués par type de contenus.
 
-Pour se rendre à cette interface de gestion, rendez-vous à [admin/content](http://clubmontagnecanadien.qc.ca/admin/content), en cliquant sur le lien « Contenu » dans le menu d'administration.
+Pour se rendre à cette interface de gestion, rendez-vous à [admin/content](http://clubmontagnecanadien.qc.ca/admin/content), en cliquant sur le lien « [Contenu](http://clubmontagnecanadien.qc.ca/admin/content) » dans le menu d'administration.
 
 ### Ajouter des contenus
 
 Cliquez sur le lien « [Ajouter du contenu](http://clubmontagnecanadien.qc.ca/node/add) », tout en haut de cette interface. L'écran suivant vous offrira de choisir parmi les types de contenus auxquels vous avez accès. Dans notre cas, ce qui nous intéresse est le type « [Calendrier des activités](http://clubmontagnecanadien.qc.ca/node/add/event-calendar) ».
 
 ### Filtrer les contenus par type
-L'interface principale de gestion des contenus de Drupal contient trois menus déroulant d'action.
+L'interface principale de gestion des contenus de Drupal contient trois menus déroulants d'action.
 * Statut
 * Type
 * Langue
@@ -62,7 +63,7 @@ Nous cherchons, dans ce cas, à éditer des contenus de type « Calendrier des a
 
 Les entêtes des colonnes du tableau de présentation de la liste des contenus du site permettent, lorsque ce sont des hyperliens, de trier à la volée les contenus selon ce critère logique. Le tri par défaut de cette interface est par date de modification décroissante.
 
-Tous en bas de la liste des contenus se trouve un outil de pagination, qui permet d'accéder aux écrans suivants et de parcourir ainsi la totalité des contenus du site.
+L'outil de paginations trouve tous en bas de la liste des contenus, il permet d'accéder aux écrans suivants et de parcourir ainsi la totalité des contenus du site.
 
 ### Liens externes
 * [Drupal concepts](https://drupal.org/documentation/concepts)
