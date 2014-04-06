@@ -18,11 +18,12 @@ C'est depuis cette interface que vous serez en mesure de faire un état des lieu
 * Informez les champs Lieux de randonnée, Kilométrage, Dénivelé, Niveau de difficulté selon les cotes et normes du club, propres à chaque activité.
 * Informez le champ « numéro de téléphone ». C'est à ce numéro que les membres intéressés par la sortie pourront contacter l'animateur. Ce champ n'est visible qu'aux membres connectés au site.
 * Informez le champ « sortie proposée par » . Il s'agit du nom de l'animateur responsable de la sortie. Ce champ n'est visible qu'aux membres connectés au site.
-* Finalement, sélectionner le type d'activité. C'est cette sélection qui déterminera si une sortie appariât dans le calendrier raquette ou ski, par exemple. Ce champ est obligatoire.
+* Finalement, sélectionner le type d'activité. C'est cette sélection qui déterminera si une sortie apparaît dans le calendrier raquette ou ski, par exemple. Ce champ est obligatoire.
 
 ### Valider et publier le contenu
 
 * Appuyez sur le bouton au libellé « Aperçu » en bas de page. Inspectez le contenu et apportez les modification souhaitées. 
+* Appuyez sur le bouton « Enregistrer » afin de publier votre sortie, qui apparaîtra au calendrier du type d'activité sélectionnée.
 
 
 
