@@ -29,7 +29,7 @@ Le détail des événements du calendrier est affiché dans une fenêtre modale,
 * Appuyez sur le bouton « Enregistrer » afin de publier votre sortie, qui apparaîtra au calendrier du type d'activité sélectionnée.
 * C'est une bonne idée d'aller valider dans le détail l'apparence de notre activité telle qu'elle apparaît dans le calendrier même, dans la fenêtre modale.
 
-[Aperçu de la fenêtre modale de détail d'une activité](https://dl-web.dropbox.com/get/Documentation%20Drupal/cmc-fenetre-modale-detail-activite.png?_subject_uid=285099218&w=AABcCoOqFzOFnnH16ZW_Xgd9QKxUbnTkYDbwjA51vyvrYg)
+[Aperçu de la fenêtre modale de détail d'une activité](https://www.dropbox.com/s/r8aawaivnmqw4xb/cmc-fenetre-modale-detail-activite.png)
 
 ## Console de gestion des contenus
 
