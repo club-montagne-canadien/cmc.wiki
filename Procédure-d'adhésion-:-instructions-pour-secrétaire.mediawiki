@@ -66,5 +66,7 @@ Dans le cas d'une adhésion de type particulier, il est souhaitable de visiter l
 Les cas à problèmes peuvent éventuellement être diagnostiqués grâce cette vue, toutes les commandes doivent porter le statut terminé à moins d'abandon en cours de transaction :
 http://clubmontagnecanadien.qc.ca/admin/commerce/orders
 
+Des opérations de masse sont aussi possibles depuis cette interface, qui permet de fermer des commande ou de supprimer des commandes incomplètes.
+
 === Mots de passe ===
 On n'envoie '''jamais''' le mot de passe d'un usager par courriel : on l'invite à demander un nouveau mot de passe si son lien de connexion unique a expiré pour une raison ou une autre. Il lui suffit dans cette interface de saisir le courriel avec lequel il est abonné au site.
