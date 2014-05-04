@@ -16,8 +16,9 @@ Aucune intervention n'est requise, l'usager qui conclut adéquatement sa transac
 
 Dans le cas d'un paiement par chèque, il faut aller effecteur deux opérations dans la boutique Commerce : 
 
-# Sous l'onglet 'Paiement' de la transaction dans la boutique pour cet usager, il faut aller modifier le statut du chèque à la catégorie 'Cleared' et sauvegarder, une fois le chèque encaissé.
 # Sous l'onglet 'Modifier', il faut aller marque la commande commande étant terminée et sauvegarder.
+# Sous l'onglet 'Paiement' de la transaction dans la boutique pour cet usager, il faut aller modifier le statut du chèque à la catégorie 'Cleared' et sauvegarder, une fois le chèque encaissé.
+
 
 La vue de gestion des membres a une opération de masse qui permet de marquer la commande comme terminée.
 http://clubmontagnecanadien.qc.ca/admin/commerce/orders
