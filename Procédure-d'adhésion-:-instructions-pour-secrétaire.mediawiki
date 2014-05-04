@@ -89,10 +89,8 @@ Des opérations de masse sont aussi possibles depuis cette interface, qui permet
 === Gestion des utilisateurs ===
 
 Il existe actuellement deux vues de gestion des usagers
-# La vue native de Drupal
-http://clubmontagnecanadien.qc.ca/admin/people
-# La vue propre au CMC
-http://clubmontagnecanadien.qc.ca/admin/gestion-membres-cmc
+# La vue native de Drupal : http://clubmontagnecanadien.qc.ca/admin/people
+# La vue propre au CMC : http://clubmontagnecanadien.qc.ca/admin/gestion-membres-cmc
 
 La vue propre au CMC contient des fonctionnalités additionnelles qui permettent, entre autres, d'isoler des membres particuliers du club à l'aide des champs du profil du membre exposés comme filtres  et de leur expédier un courriel dans une interface de gestion du site.
 
