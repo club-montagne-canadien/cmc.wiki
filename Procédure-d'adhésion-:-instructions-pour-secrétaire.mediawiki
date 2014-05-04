@@ -10,20 +10,27 @@ Il contient des informations concernant le type de commande que l'usager a cré�
 
 == Paiement Paypal ==
 
-Aucune intervention n'est requise, l'usager qui complète adéquatement sa transaction et qui définit son mot de passe Drupal dans les 12 heures suivant la transaction se voit attribuer le rôle 'Membre CMC actif'.
+Aucune intervention n'est requise, l'usager qui conclut adéquatement sa transaction et qui définit son mot de passe Drupal dans les 24 heures suivant la transaction se voit attribuer le rôle 'Membre CMC actif' et est abonné à la liste de diffusion Mailchimp. Il est autonome avec son abonnement depuis le moment ou il le crée et conclut sa transaction Paypal.
 
 == Paiement par chèque ==
 
 Dans le cas d'un paiement par chèque, il faut aller effecteur deux opérations dans la boutique Commerce : 
 
-# Sous l'onglet paiement, il faut aller modifier le statut du chèque à la catégorie 'Cleared' et sauvegarder, une fois le chèque encaissé.
-# Sous l'onglet Modifier, il faut aller marque la commande commande étant terminée et sauvegarder.
+# Sous l'onglet 'Paiement' de la transaction dans la boutique pour cet usager, il faut aller modifier le statut du chèque à la catégorie 'Cleared' et sauvegarder, une fois le chèque encaissé.
+# Sous l'onglet 'Modifier', il faut aller marque la commande commande étant terminée et sauvegarder.
+
+La vue de gestion des membres a une opération de masse qui permet de marquer la commande comme terminée.
+http://clubmontagnecanadien.qc.ca/admin/commerce/orders
 
 L'utilisateur se verra automatiquement attribuer le rôle 'Membre CMC actif' une fois ces opérations complétées. Il aura donc accès à tous les services disponibles sur le site.
 
-Les champs sous la rubrique 'Champs de gestion', tout en bas, servent cette fonction.
+Au moment de passer sa commande, trois courriels sont expédiés, que le paiement soit chèque ou Paypal
 
-Le lien contenu dans le courriel pour rechercher le membre et éditer son profil est contenu dans le courriel au secrétaire.
+# L'usager reçoit une conformation Commerce de sa commande
+# L'usager reçoit un courriel de Drupal avec un lien de connexion unique qui lui permet de définir son mot de passe dans les 24 heures.
+# Le secrétaire reçoit un avis de transaction avec des liens de gestion pour le nouvel usager et son compte Drupal ET sa transaction dans la boutique.
+
+Le lien contenu dans le courriel pour rechercher le membre et éditer son profil est contenu dans le courriel au secrétaire. Inutile de communiquer avec lui
 
 == Adhésion familiale ==
 
@@ -31,42 +38,63 @@ Dans le cas d'une adhésion familiale, certaines étapes supplémentaires sont r
 
 ==== Pour l'utilisateur payeur ====
 
-# Visiter le profil depuis le lien contenu dans le courriel et placer son statut à 'Type de membre' = 'Membre familial'
-# Prendre note du nom, prénom et courriel de l'utilisateur invité.
+# Visiter le profil depuis le lien contenu dans le courriel et placer son statut à 'Type de membre' = 'Membre familial'. Les champs sous la rubrique 'Champs de gestion', tout en bas du profil utilisateur, servent cette fonction. On étiquette ainsi le membre familial payeur et le membre familial non payeur.
+# Prendre note du nom, prénom et courriel de l'utilisateur invité (non payeur).
 
 ==== Pour l'utilisateur invité ====
 
 # Dans un nouvel onglet, se rendre dans l'interface de gestion des membres et ajouter un nouvel utilisateur :  http://clubmontagnecanadien.qc.ca/admin/people/create
-# Rapporter le courriel, le nom, l'adresse, et les informations connues, grâce au profil utilisateur du membre payeur, laisser les champs inconnus vides.
-# Créer un mot de passe quelconque pour le nouvel usager : il ne servira plus jamais de toutes manière, vous n'avez pas à lui transmettre.
+# Rapporter le courriel, le nom, l'adresse, et les informations connues, grâce au profil utilisateur du membre payeur, laisser les champs inconnus vides : ce sera à l'utilisateur de les compléter si nous ne disposons pas de l'information.
+# Créer un mot de passe quelconque pour le nouvel usager : il ne servira plus jamais de toute manière, vous n'avez pas à lui transmettre.
+# Cocher la case " Notifier l'utilisateur de la création de son nouveau compte", sinon, aucun courriel ne sera transmis à personne.
 # Lui attribuer le rôle 'Membre CMC actif'.
 # Compléter le reste des champs, non-obligatoires dans le profil utilisateur (contrairement au formulaire d'adhésion) si nous disposons de l'information.
 # Affecter le statut 'Type de membre' = 'Membre familial'
-# Référencer l'usager payeur qui a initié la commande d'un abonnement familial à l'aide du champ 'Référence vers l'usager parent'.
+# Référencer l'usager payeur qui a initié la commande d'un abonnement familial à l'aide du champ 'Référence vers l'usager parent'. Cette référence est unidirectionnelle et ne doit pas pas être faite du membre familial payeur vers le membre familial non payeur.
 # Finalement, il sera souhaitable, bien que pas strictement essentiel, d'aviser manuellement le nouvel utilisateur invité par un courriel supplémentaire depuis l'adresse secretaire@clubmontagnecanadien.qc.ca afin de lui formuler le souhait qu'il ou elle complète les parties du formulaires plus personnelles : implication bénévole, premiers soins, téléphone, adresse,  etc.
+
+La case à cocher au libellé " Notifier l'utilisateur de la création de son nouveau compte" est ESSENTIELLE si on souhaite que les choses se déroulent bien lors de cette étape. C'est ce qui permet à l'utilisateur de définir son nouveau mot de passe.
 
 Inutile de transmettre le mot de passe, le nouvel usager recevra un lien de connexion unique, ou procédera en faisant la demande d'un nouveau mot de passe, exactement comme les autres usagers.
 
-Si par mégarde, on avait oublié de cocher la case 'Notifier l'utilisateur de la création de son nouveau compte' en créant son compte, on peut transmettre l'url de demande de mot de passe à l'utilisateur dans un courriel manuel :  http://clubmontagnecanadien.qc.ca/user/password
+Si par mégarde, on avait oublié de cocher la case 'Notifier l'utilisateur de la création de son nouveau compte' en créant son compte, on peut transmettre l'url de demande de mot de passe à l'utilisateur dans un courriel manuel, afin qu'il complète les champs de son compte :  http://clubmontagnecanadien.qc.ca/user/password
 
+C'est alors une bonne idée de lui écrire depuis l'adresse secrétaire@club….
 
 == Opérations supplémentaires sur le compte utilisateur ==
 
-Dans le cas d'une adhésion de type particulier, il est souhaitable de visiter le profil de l'usager et de le marquer adéquatement, afin de pouvoir filtrer ces usagers dans la vue de recherche.
+Dans le cas d'une adhésion de type particulier, il est souhaitable de visiter le profil de l'usager et de le marquer adéquatement  à l'aide du champ, afin de pouvoir filtrer ces usagers dans la vue de recherche.
+
+'''Pour le champ ''type de membre''''
 
 * Membre familial payeur
 * Membre familial invité
 * Membre honorifique
-* Membre 
 
+La valeur par défaut de ce champ de gestion est "Membre régulier". Cette valeur est informée par défaut lors de la création d'un compte, peu importe la méthode de création, à l'insu des usagers anonymes qui créent un nouveau compte.
+
+'''Pour le champ ''référence à l'usager parent''''
+
+Seul le membre familial invité (non payeur) doit référencer son membre payeur. La relation est unidirectionnelle. Cette opération doit être faite manuellement lors de la création par un administrateur d'un compte de type membre familial. 
 
 == Débogage, trucs et bonnes pratiques ==
 
 === Suivi des commandes, survol ===
+
 Les cas à problèmes peuvent éventuellement être diagnostiqués grâce cette vue, toutes les commandes doivent porter le statut terminé à moins d'abandon en cours de transaction :
 http://clubmontagnecanadien.qc.ca/admin/commerce/orders
 
-Des opérations de masse sont aussi possibles depuis cette interface, qui permet de fermer des commande ou de supprimer des commandes incomplètes.
+Des opérations de masse sont aussi possibles depuis cette interface, qui permettent de fermer des commande ou de supprimer des commandes incomplètes.
+
+=== Gestion des utilisateurs ===
+
+Il existe actuellement deux vues de gestion des usagers
+# La vue native de Drupal
+http://clubmontagnecanadien.qc.ca/admin/people
+# La vue propre au CMC
+http://clubmontagnecanadien.qc.ca/admin/gestion-membres-cmc
+
+La vue propre au CMC contient des fonctionnalités additionnelles qui permettent, entre autres, d'isoler des membres particuliers du club à l'aide des champs du profil du membre exposés comme filtres  et de leur expédier un courriel dans une interface de gestion du site.
 
 === Mots de passe ===
 On n'envoie '''jamais''' le mot de passe d'un usager par courriel : on l'invite à demander un nouveau mot de passe si son lien de connexion unique a expiré pour une raison ou une autre. Il lui suffit dans cette interface de saisir le courriel avec lequel il est abonné au site.
