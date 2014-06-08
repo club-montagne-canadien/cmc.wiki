@@ -1,8 +1,7 @@
-#Installation d'un site de développement local du CMC
+Les instructions pas à pas suivantes présume des choses suivantes, afin d'être fonctionnelles. Si ces conditions ne sont pas satisfaites, l'installation ne pourra être complétée.
 
-Ce pas à pas présume des choses suivantes :
 * Vous disposez d'un environnement local tel que [DrupalPro](https://drupal.org/project/drupalpro), une image disque de Ubuntu 12.04 LTS préconfigurée pour le développement Drupal local.
-* Cette image disque est installé sur votre poste de travail à l'aide de [Virtual Box](https://www.virtualbox.org).
+* Cette image disque est installée sur votre poste de travail à l'aide de [Virtual Box](https://www.virtualbox.org).
 * Vous utilisez les scripts Drush Quickstart dans Drupalpro (Home/Drush add-ons/quickstart). Voir [ce billet](https://drupal.org/node/1917076) pour plus de clarté. C'est eux qui sont responsables des commandes telles que drush quickstart-create(qc).
 * Vous êtes minimalement à l'aise avec la ligne de commande dans le terminal.
 * Vous avez un compte BitBucket et vous avez été autorisé par un administarteur à cloner le dépôt git du CMC situé à l'adresse [bitbucket.org/cmcwebteam/cmc](https://bitbucket.org/cmcwebteam/cmc).
@@ -55,7 +54,7 @@ cd ~/websites
 rm -R localdev.clubmontagnecanadien.qc.ca
 ```
 
-## Cloner le dépôt git du projet dnas le répertoire websites
+## Cloner le dépôt git du projet dans le répertoire websites
 ```
 ~/websites$ git clone git@bitbucket.org:cmcwebteam/cmc.git --branch=dev
 ```
