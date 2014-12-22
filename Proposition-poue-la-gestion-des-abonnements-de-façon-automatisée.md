@@ -1,0 +1,9 @@
+Voici ma proposition pour gérer de façon automatisée les abonnements sur le site WEB en utilisant le système de license.
+
+1. Les licenses auront une période de validité de 12 mois pour les membres régulier et famille et illimité pour les membres honoraires.
+2. Lors de l'achat d'une license une nouvelle license sera émise et elle sera valide pour une période de 12 mois jour pour jour après la date d'achat.
+3. Lors du renouvellement d'une license la license actuelle se verra ajouté 12 mois à sa validité actuelle si la license est toujours valide ou 12 mois après la date actuelle si le renouvellement s'est fait après la date de fin de validité de la license actuelle.
+4. Pour débuter nous assignerons des licenses valides jusqu'au 15 février 2015 à tous les membres régulier et famille actuels qui sont en règles pour l'année 2014.
+5. Les nouveaux membres ayant payés depuis le 1er novembre se verront mettre la validité de leur license 12 mois après leur paiement ou au 31 janvier 2016 si c'est ça qu'il leur a été promis.
+6. Tuutes ces règles seront appliquées automatiquement par le site WEB lors d'un paiement pas Paypal et manuellement pour les paiements par chèque.
+7.
