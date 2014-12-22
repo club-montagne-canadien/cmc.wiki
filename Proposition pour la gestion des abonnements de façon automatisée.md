@@ -6,6 +6,7 @@ Voici ma proposition pour gérer de façon automatisée les abonnements sur le s
 4. Pour débuter nous assignerons des licenses valides jusqu'au 15 février 2015 à tous les membres régulier et famille actuels qui sont en règles pour l'année 2014.
 5. Les nouveaux membres ayant payés depuis le 1er novembre se verront mettre la validité de leur license 12 mois après leur paiement ou au 31 janvier 2016 si c'est ça qu'il leur a été promis.
 6. Toutes ces règles seront appliquées automatiquement par le site WEB lors d'un paiement pas Paypal et manuellement pour les paiements par chèque.
+7. De plus, dans la vue des membres il sera aussi possible de faire lister les membres ainsi que leurs enfants dont la license est valide ou invalide en date du jour.
 
 Cette façon de fonctionner est différente de la façon actuelle dans le sens qu'un nouveau membre aura toujours 12 mois de membership à partir de sa date d'achat. Contrairement à actuellement où c'est jusqu'au mois de janvier de la prochaine année.
 
