@@ -1,6 +1,6 @@
 Voici ma proposition pour gérer de façon automatisée les abonnements sur le site WEB en utilisant le système de license.
 
-1. Les licenses seront valides jusqu'au 31 janvier de l'année suivante si renouvellées ou achetées avant le 1er novembre de l'année courante ou jusqu'au 31 janvier de l'autre année qui suit si renouvellé après le 1er novembre de l'année courante pour les membres régulier et famille, et illimité pour les membres honoraires.
+1. Les licenses seront valides jusqu'au 31 janvier de l'année suivante si renouvellées ou achetées avant le 1er novembre de l'année courante ou jusqu'au 31 janvier de l'autre année qui suit si renouvellé après le 1er novembre de l'année courante pour les membres régulier et famille, et illimité pour les membres honoraires.  Par exemple un abonnement fait en octobre 2014 sera valide jusqu'au 31 janvier 2015.  Tandis qu'un abonnement ou renouvellement fait le 1er novembre 2014 sera valide jusqu'au 31 janvier 2016.
 2. Lors de l'achat d'une license une nouvelle license sera émise et elle sera valide jusqu'au 31 janvier tel que spécifié à l'article 1.
 4. Pour débuter nous assignerons des licenses valides jusqu'au 15 février 2015 à tous les membres régulier et famille actuels qui sont en règles pour l'année 2014.
 5. Les nouveaux membres ayant payés depuis le 1er novembre se verront mettre la validité de leur license 31 janvier 2016.
