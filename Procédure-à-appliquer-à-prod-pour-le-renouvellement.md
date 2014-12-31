@@ -6,4 +6,4 @@
 3. Enlever les licenses assignées à l'usager visiteur : 
     - DELETE FROM `dr1_commerce_license` WHERE uid=0
 4. Détruire les licenses sans usager et doublons à partir de la page de gestion des licenses : 
-    - admin/commerce/licenses/list?uid=&title=&type=All&page=4&&order=name&sort=desc
+    - admin/commerce/licenses/list?uid=&title=&type=All&&order=name&sort=asc
