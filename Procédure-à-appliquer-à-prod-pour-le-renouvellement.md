@@ -3,5 +3,5 @@
     - License duration limité, 1 ans
 2. Aller mettre manuellement dans la BD l'expiration au 31 janvier 2015 :
     UPDATE `dr1_commerce_license` SET `expires`=1422766799,`expires_automatically`=1 WHERE status=2
-3. 
-
+3. Enlever les licenses assignées à l'usager visiteur : 
+    DELETE FROM `dr1_commerce_license` WHERE uid=0
