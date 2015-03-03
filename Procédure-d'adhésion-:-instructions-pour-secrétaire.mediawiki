@@ -52,7 +52,7 @@ Dans le cas d'une adhésion familiale, certaines étapes supplémentaires sont r
 # Compléter le reste des champs, non-obligatoires dans le profil utilisateur (contrairement au formulaire d'adhésion) si nous disposons de l'information.
 # Affecter le statut 'Type de membre' = 'Membre familial'
 # Référencer l'usager payeur qui a initié la commande d'un abonnement familial à l'aide du champ 'Référence vers l'usager parent'. Cette référence est unidirectionnelle et ne doit pas pas être faite du membre familial payeur vers le membre familial non payeur.
-# Finalement, il sera souhaitable, bien que pas strictement essentiel, d'aviser manuellement le nouvel utilisateur invité par un courriel supplémentaire depuis l'adresse secretaire@clubmontagnecanadien.qc.ca afin de lui formuler le souhait qu'il ou elle complète les parties du formulaires plus personnelles : implication bénévole, premiers soins, téléphone, adresse,  etc.
+# Finalement, il sera souhaitable, bien que pas strictement essentiel, d'aviser manuellement le nouvel utilisateur invité par un courriel supplémentaire depuis l'adresse secretaire@clubmontagnecanadien.qc.ca afin de lui formuler le souhait qu'il ou elle complète les parties du formulaire plus personnelles : implication bénévole, premiers soins, téléphone, adresse,  etc.
 
 La case à cocher au libellé " Notifier l'utilisateur de la création de son nouveau compte" est ESSENTIELLE si on souhaite que les choses se déroulent bien lors de cette étape. C'est ce qui permet à l'utilisateur de définir son nouveau mot de passe.
 
@@ -97,3 +97,16 @@ La vue propre au CMC contient des fonctionnalités additionnelles qui permettent
 
 === Mots de passe ===
 On n'envoie '''jamais''' le mot de passe d'un usager par courriel : on l'invite à demander un nouveau mot de passe si son lien de connexion unique a expiré pour une raison ou une autre. Il lui suffit dans cette interface de saisir le courriel avec lequel il est abonné au site.
+
+
+=== Renouvellement ===
+Le 1 novembre, s’il y a un changement de tarif, on doit mettre à jour le lien suivant : http://clubmontagnecanadien.qc.ca/admin/commerce/products
+Pour modifier le texte du courriel envoyé suite à la réception d’une demande (entre autre changer la date de fin de l’abonnement) :
+http://clubmontagnecanadien.qc.ca/admin/commerce/config/checkout/rules/manage/commerce_checkout_order_email/edit/3
+Pour modifier le texte afficher sur le site à la fin de la transaction (pas nécessaire au renouvellement pas de date à changer) :
+http://clubmontagnecanadien.qc.ca/admin/commerce/config/checkout/form/pane/checkout_completion_message
+Pour l’envoi du courriel invitant à renouveler, on utilise la vue personnes/gestion des membres CMC. On sélectionne les destinataires en utilisant  Type de membre et en sélectionnant membre régulier et membre familial avec la touche Contrôle (CTRL), on sélectionne expire avant 30 janvier 201? On applique la sélection et on sélectionne tous les membres. On doit par la suite désélectionné les membres parents ayant déjà payé le renouvellement (celui qui n’a pas de licence). Enfin on sélectionne Action/envoyer un courriel de renouvellement de l’adhésion.
+Avec un paiement PayPal, le membre reçoit un courriel confirmant la date d’expiration de l’abonnement. S’il s’agit un renouvellement familial, il faut s’assurer que l’autre membre est bien dans la base de données. Le membre peut profiter du renouvellement pour devenir un membre familial, changer de personne associée ou ajouter un courriel à l’autre membre. On doit vérifier l'abonnement à l'infolettre pour les 2 membres.
+Par chèque, si le membre a fait l’inscription du renouvellement sur le site, il y a une commande en attende et enencaissant la commande par le choix Cleared, un courriel est envoyé pour confirmer l’abonnement et son expiration. On doit par la suite aller dans la fenêtre modifier commande et choisir l’action simultate checkout completion pour compléter la création de la licence.
+Pour les membres qui envoient un chèque sans aller sur le site on doit créer une commande dans l’onglet Boutique/commande Créer une commande. On doit sélectionner un produit en inscrivant « cot » dans ajouter un élément de commande, choisissez le type de cotisation et confirmer par Ajouter un produit. Par la suite à information sur l’utilisateur, on inscrit le nom et l’adresse de courriel déjà dans Drupall. On sélectionne le statut terminer et on enregistre. Par la suite il faut encaisser le chèque de la commande et une nouvelle licence sera produite dans le système. Dernière étape, à l’onglet modifier la commande, utiliser la commande simultate checkout completion
+15 jours avant la date d’expiration de la licence, le site envoie un courriel aux membres n'ayant payés. Pour modifier le courriel http://clubmontagnecanadien.qc.ca/admin/config/workflow/rules/components/manage/rules_envoyer_courriel_de_renouvellement/edit/2. Il faut envoyer un courriel manuellement pour les parents (ceux qui n’ont pas de licence). Faire attention d’exclure les membres honorifiques.
